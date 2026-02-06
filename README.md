@@ -1,0 +1,2 @@
+# bwConfig
+Setting up git
