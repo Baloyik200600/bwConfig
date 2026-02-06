@@ -1,0 +1,4 @@
+# configaration file for big wig Electronics
+# created by Baloyi karabo -06 February 2026
+timeout=45
+
